@@ -1060,6 +1060,7 @@ lemma open_preimage_nth:
   "open S \<Longrightarrow> open {s::('a::real_normed_vector^'n::finite). s $ i \<in> S}"
   unfolding open_contains_ball apply clarsimp
   apply(erule_tac x="x$i" in ballE; clarsimp)
+  apply(rename_tac x e)
   apply(rule_tac x=e in exI; clarsimp simp: dist_norm subset_eq ball_def)
   apply(rename_tac x e y, erule_tac x="y$i" in allE)
   using Finite_Cartesian_Product.norm_nth_le
@@ -1190,7 +1191,7 @@ thm at_within_def nhds_metric nhds_def eventually_inf_principal eventually_nhds_
 thm has_derivative_at_within Lim_ident_at \<comment> \<open> derivative at within \<close>
 thm has_real_derivative_iff_has_vector_derivative \<comment> \<open> real vs vector derivative \<close>
 thm Rolle_deriv mvt mvt_simple mvt_very_simple mvt_general \<comment> \<open> mean value theorem \<close>
-thm banach_fix banach_fix_type \<comment> \<open> banach fixpoint theorems \<close>
+thm banach_fix_type \<comment> \<open> banach fixpoint theorems \<close>
 thm has_derivative_componentwise_within tendsto_componentwise_iff bounded_linear_compose
 thm bounded_linear_compose
 thm c1_implies_local_lipschitz
