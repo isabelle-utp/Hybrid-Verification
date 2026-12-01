@@ -11,7 +11,6 @@ theory Diff_Dyn_Logic
     "Matrix_ODE_Verify.MTX_Flows"
 begin
 
-
 subsection \<open> Derivation of the rules of dL \<close>
 
 lemma nmods_g_orbital_on_discrete [closure]:
